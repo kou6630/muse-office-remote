@@ -1,0 +1,5 @@
+:root { color-scheme: dark; background: #14202a; color: #edf1ef; font: 16px/1.6 system-ui, sans-serif; }
+body { margin: 0; min-height: 100dvh; display: grid; place-items: center; }
+main { margin: 24px; width: min(400px, 85vw); padding: 24px; box-sizing: border-box; background: #223744; border: 1px solid #40616d; border-radius: 15px; }
+h1 { margin: 0 0 12px; color: #f4dba3; font-size: 25px; }
+p { margin: 0; }
